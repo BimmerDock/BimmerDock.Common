@@ -24,8 +24,22 @@ public class EdiabasConfigTests
 
         EdiabasConfig.SetInterface(InterfaceKind.KDcan);
         Assert.Equal("0", EdiabasConfig.ReadLoadWin64());
+    }
+
+    [Theory]
+    [InlineData(InterfaceKind.Icom)]
+    [InlineData(InterfaceKind.Enet)]
+    public void Offline_goes_back_to_the_32_bit_default(InterfaceKind from)
+    {
+        using var ediabas = new TempEdiabas();
+        EdiabasConfig.SetInterface(from);
+        Assert.Equal("1", EdiabasConfig.ReadLoadWin64());
+
         EdiabasConfig.SetInterface(InterfaceKind.Offline);
+        Assert.Equal("NUL", EdiabasConfig.ReadInterface());
         Assert.Equal("0", EdiabasConfig.ReadLoadWin64());
+        // Back to exactly the original file
+        Assert.Equal(TempEdiabas.EdiabasIni, ediabas.Text("EDIABAS.INI"));
     }
 
     [Fact]

@@ -92,12 +92,13 @@ public static class EdiabasConfig
 
     /// <summary>
     /// Per the EDIABAS 7.7 configuration guide: ICOM and ENET run with the 64-bit EDIABAS (1),
-    /// the K+DCAN OBD driver with the 32-bit one (0). Offline / other: no requirement.
+    /// the K+DCAN OBD driver with the 32-bit one (0). Offline goes back to the EDIABAS default (0), the state of a
+    /// fresh install, so leaving ICOM / ENET leaves nothing behind. Other (unknown) interfaces: no requirement.
     /// </summary>
     public static string? RequiredLoadWin64(InterfaceKind kind) => kind switch
     {
         InterfaceKind.Icom or InterfaceKind.Enet => "1",
-        InterfaceKind.KDcan => "0",
+        InterfaceKind.KDcan or InterfaceKind.Offline => "0",
         _ => null
     };
 

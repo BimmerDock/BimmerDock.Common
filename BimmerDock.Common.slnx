@@ -1,8 +1,10 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/BimmerDock.Ediabas/BimmerDock.Ediabas.csproj" />
+    <Project Path="src/BimmerDock.Shared/BimmerDock.Shared.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/BimmerDock.Ediabas.Tests/BimmerDock.Ediabas.Tests.csproj" />
+    <Project Path="tests/BimmerDock.Shared.Tests/BimmerDock.Shared.Tests.csproj" />
   </Folder>
 </Solution>

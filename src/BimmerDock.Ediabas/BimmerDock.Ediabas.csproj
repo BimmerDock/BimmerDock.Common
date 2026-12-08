@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>BimmerDock.Ediabas</PackageId>
+    <Description>The EDIABAS configuration of a PC, shared by the BimmerDock apps (ESeries Switch, ESeries Link, ESeries Studio): which EDIABAS is active (E-series tools or ISTA+), the diagnostic interface (ICOM, ENET, K+DCAN, offline) with LoadWin64, the ICOM / ENET address, the K+DCAN port and the NFS (WinKFP) interface. INI files are edited byte-exact, one line at a time, with a backup.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <InternalsVisibleTo Include="BimmerDock.Ediabas.Tests" />
+  </ItemGroup>
+
+</Project>

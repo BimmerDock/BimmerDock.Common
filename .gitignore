@@ -1,0 +1,13 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+artifacts/
+
+# Visual Studio / per-user files
+.vs/
+*.user
+*.suo
+*.rsuser
+
+# Other
+*.log

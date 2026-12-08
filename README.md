@@ -34,7 +34,8 @@ project here instead of the package.
 dotnet test BimmerDock.Common.slnx
 ```
 
-Release: push a version tag (`v0.1.0`); the CI builds, tests and publishes the packages to nuget.org.
+Release: push a version tag (`v0.1.0`); the CI builds, tests and publishes the packages to nuget.org
+(Trusted Publishing, no stored API key).
 
 ## License
 

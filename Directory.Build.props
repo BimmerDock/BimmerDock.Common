@@ -7,7 +7,7 @@
     <LangVersion>latest</LangVersion>
 
     <!-- One version for every package of the repository; the CI takes it from the tag (v0.1.0) -->
-    <Version>0.3.0</Version>
+    <Version>0.4.0</Version>
     <Authors>BimmerDock</Authors>
     <Company>BimmerDock</Company>
     <Copyright>Copyright © 2026 BimmerDock. MIT License.</Copyright>

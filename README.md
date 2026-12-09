@@ -7,7 +7,7 @@ without the others installed. A fix is made once, here, and every app gets it wi
 
 | Package | What it does |
 |---|---|
-| **BimmerDock.Ediabas** | The EDIABAS configuration of the PC: which EDIABAS is active (E-series tools or ISTA+), the interface (ICOM, ENET, K+DCAN, offline) with `LoadWin64`, the ICOM and ENET address, the K+DCAN port, the NFS (WinKFP) interface. |
+| **BimmerDock.Ediabas** | The EDIABAS configuration of the PC: which EDIABAS is active (E-series tools or ISTA+), the interface (ICOM, ENET, K+DCAN, offline) with `LoadWin64`, the ICOM and ENET address, the K+DCAN port, the NFS (WinKFP) interface. `BackupCleanup` keeps the backup folders from growing forever (older than 30 days goes, the newest 5 of every file always stay). |
 | BimmerDock.Icom *(planned)* | Finding ICOM / ICOM Next interfaces (SLP), reserving and releasing them (nVM). |
 | **BimmerDock.Shared** | What the apps share on one PC: the folder `C:\ProgramData\BimmerDock` (writable for every signed-in user, whoever creates it) and the ESeries Link's state file `link-state.json` (ICOMs, reservations, car, battery) with atomic writes and a watcher; and the Link's command pipe (`LinkPipeServer` / `LinkPipeClient`): the other apps ask the running Link to reserve or release an ICOM, only the Windows user who runs the Link can connect. Fields and commands are only ever added, so apps of different versions understand each other. |
 

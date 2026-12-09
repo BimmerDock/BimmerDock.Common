@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <PackageId>BimmerDock.Shared</PackageId>
-    <Description>What the BimmerDock apps (ESeries Link, ESeries Switch, ESeries Studio) share on one PC: the shared folder C:\ProgramData\BimmerDock, and the state file of the ESeries Link (the ICOMs it sees, their reservations and the connected car), with atomic writes and a change watcher.</Description>
+    <Description>What the BimmerDock apps (ESeries Link, ESeries Switch, ESeries Studio) share on one PC: the shared folder C:\ProgramData\BimmerDock, and the state file of the ESeries Link (the ICOMs it sees, their reservations and the connected car), with atomic writes and a change watcher; and its command pipe, to ask the running Link to reserve or release an ICOM.</Description>
   </PropertyGroup>
 
   <ItemGroup>

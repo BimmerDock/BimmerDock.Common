@@ -34,6 +34,12 @@ public sealed class LinkState
 
     public List<LinkDevice> Devices { get; set; } = [];
 
+    /// <summary>
+    /// The name of the Link's command pipe (<see cref="LinkPipe"/>), or null: an older Link, or the pipe could not be
+    /// opened. Only then can other apps ask it to reserve or release.
+    /// </summary>
+    public string? CommandPipe { get; set; }
+
     internal static readonly JsonSerializerOptions Json = new()
     {
         WriteIndented = true,

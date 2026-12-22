@@ -11,6 +11,10 @@ public class LinkPipeTests
 
     static readonly TimeSpan Timeout = TimeSpan.FromSeconds(10);
 
+    // It is one value for the whole process: a test that changes it must not leave it to the next one, and a slow
+    // build machine needs more than the default
+    public LinkPipeTests() => LinkPipeClient.ConnectTimeout = Timeout;
+
     [Fact]
     public async Task A_request_reaches_the_handler_and_its_answer_comes_back()
     {

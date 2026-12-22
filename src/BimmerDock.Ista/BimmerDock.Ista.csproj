@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- No Windows or UI dependency -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- For the file system that SQLite reads the cut up databases of ISTA with -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- Only parameters that need an explanation have one -->
+    <NoWarn>$(NoWarn);CS1573</NoWarn>
+    <PackageId>BimmerDock.Ista</PackageId>
+    <Description>Reads the databases of a BMW ISTA that the user has on disk, installed or only unpacked, without running it and without writing into it: opening them (encrypted index, databases cut into 2 GB pieces), the rules that say which cars a document is for, the car behind a chassis number, texts and pictures. Contains no BMW data. Shared by the BimmerDock apps ESeries Repair and, later, ESeries Wiring.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- SQLite with "SQLite3 Multiple Ciphers": the index of ISTA is encrypted -->
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.16" />
+    <PackageReference Include="SQLite3MC.PCLRaw.bundle" Version="2.8.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <InternalsVisibleTo Include="BimmerDock.Ista.Tests" />
+  </ItemGroup>
+
+</Project>
